@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Marco Angioli | Hardware Architect & AI Researcher</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Marco Angioli - Ph.D. researcher specializing in algorithmic-hardware co-design for efficient embedded intelligence. Sapienza University of Rome." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">MA<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <i class="fa-solid fa-microchip"></i>
+          Ph.D. Candidate &mdash; Defense May 2026
+        </div>
+        <h1>Marco Angioli</h1>
+        <p class="hero-tagline">
+          Designing the next generation of <span class="gradient-text">intelligent hardware</span> for edge AI &mdash;
+          from brain-inspired algorithms to silicon.
+        </p>
+        <p class="hero-sub">
+          Algorithmic-hardware co-design for Hyperdimensional Computing, RISC-V accelerators, and embedded intelligence at Sapienza University of Rome.
+        </p>
+        <div class="hero-actions">
+          <a href="#research" class="btn btn-primary">Explore My Research</a>
+          <a href="CV.pdf" target="_blank" class="btn btn-outline">
+            <i class="fa-solid fa-download"></i> Download CV
+          </a>
+        </div>
+        <div class="hero-social">
+          <a href="https://github.com/marcoangioli" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://scholar.google.com/" target="_blank" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:angioli.marco@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-photo-wrapper">
+          <img src="your-photo.jpeg" alt="Marco Angioli" class="hero-photo" />
+          <div class="photo-ring"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-number" data-target="22">0</span>
+        <span class="stat-label">Publications</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number" data-target="10">0</span>
+        <span class="stat-label">First Author</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number" data-target="8">0</span>
+        <span class="stat-label">Journal Papers</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number" data-target="7">0</span>
+        <span class="stat-label">Theses Supervised</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-number">01</span>
+        About Me
+      </h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="lead">
+            I am a Ph.D. candidate in Information and Communications Technologies at <strong>Sapienza University of Rome</strong>, specializing in the algorithmic-hardware co-design of dedicated accelerators for next-generation AI on resource-constrained devices.
+          </p>
+          <p>
+            My work spans the full design stack &mdash; from mathematical reformulation of learning algorithms and brain-inspired computing paradigms to RTL design, FPGA prototyping, and ASIC synthesis &mdash; with a relentless focus on minimizing energy consumption and execution time for edge intelligence.
+          </p>
+          <p>
+            I have published <strong>22 papers</strong> (10 as first author) across top IEEE and ACM venues, co-supervised <strong>7 Master's theses</strong>, and delivered <strong>160 hours of university teaching</strong>. My open-source framework <strong>AeneasHDC</strong> is the first automatic platform for deploying Hyperdimensional Computing models on FPGAs.
+          </p>
+        </div>
+        <div class="about-details">
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fa-solid fa-university"></i></div>
+            <div>
+              <h4>Affiliation</h4>
+              <p>Sapienza University of Rome<br />DIET Department, Digital Systems Lab</p>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fa-solid fa-user-tie"></i></div>
+            <div>
+              <h4>Supervisor</h4>
+              <p>Prof. Mauro Olivieri</p>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fa-solid fa-globe"></i></div>
+            <div>
+              <h4>Visiting Research</h4>
+              <p>AASS Research Centre<br />&Ouml;rebro University, Sweden</p>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-icon"><i class="fa-solid fa-language"></i></div>
+            <div>
+              <h4>Languages</h4>
+              <p>Italian (Native), English (C1), French (A2)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Areas -->
+  <section class="section section-alt" id="research">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-number">02</span>
+        Research
+      </h2>
+      <p class="section-intro">My research enables efficient embedded intelligence on resource-constrained devices through algorithmic-hardware co-design, spanning three core pillars:</p>
+
+      <div class="research-grid">
+        <div class="research-card" data-aos>
+          <div class="research-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>Hyperdimensional Computing</h3>
+          <p>
+            Brain-inspired computing with high-dimensional distributed representations. I design dedicated hardware accelerators for HDC/VSA models &mdash; including binary, integer, and Modular Composite Representations &mdash; achieving up to <strong>3 orders of magnitude speedup</strong> vs. software implementations.
+          </p>
+          <div class="research-tags">
+            <span>HDC/VSA</span><span>MCR</span><span>Binary Spatter Codes</span><span>FPGA</span><span>ASIC</span>
+          </div>
+        </div>
+
+        <div class="research-card" data-aos>
+          <div class="research-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>RISC-V Hardware Acceleration</h3>
+          <p>
+            Custom ISA extensions and reconfigurable coprocessors for the open-source RISC-V Klessydra core family. My HDCU accelerator achieves <strong>13.5&ndash;2,147x speedup</strong> on classification tasks with full GCC compiler integration. Novel variable-latency arithmetic units deliver <strong>94% energy reduction</strong>.
+          </p>
+          <div class="research-tags">
+            <span>RISC-V</span><span>Custom ISA</span><span>Vector Processing</span><span>Klessydra</span>
+          </div>
+        </div>
+
+        <div class="research-card" data-aos>
+          <div class="research-icon"><i class="fa-solid fa-robot"></i></div>
+          <h3>Embedded Online Learning</h3>
+          <p>
+            Efficient implementations of contextual bandit algorithms and reinforcement learning on embedded platforms. Combining the Sherman-Morrison-Woodbury formula with vector acceleration yields <strong>58x speedup and 98% energy reduction</strong> for LinearUCB on three embedded targets.
+          </p>
+          <div class="research-tags">
+            <span>Contextual Bandits</span><span>LinUCB</span><span>HD-CB</span><span>Edge AI</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Results -->
+      <div class="results-grid">
+        <div class="result-item">
+          <span class="result-value">2,147x</span>
+          <span class="result-desc">Speedup on HDC classification (HDCU accelerator)</span>
+        </div>
+        <div class="result-item">
+          <span class="result-value">98%</span>
+          <span class="result-desc">Energy reduction for contextual bandits on embedded systems</span>
+        </div>
+        <div class="result-item">
+          <span class="result-value">1000x</span>
+          <span class="result-desc">MCR accelerator speedup vs. software across 123 datasets</span>
+        </div>
+        <div class="result-item">
+          <span class="result-value">94%</span>
+          <span class="result-desc">Energy savings with novel variable-latency divider (FPGA &amp; ASIC)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="section" id="publications">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-number">03</span>
+        Publications
+      </h2>
+      <p class="section-intro">22 publications including 8 journal articles and 14 conference papers. 10 as first author.</p>
+
+      <div class="pub-filters">
+        <button class="pub-filter active" data-filter="all">All (22)</button>
+        <button class="pub-filter" data-filter="journal">Journals (8)</button>
+        <button class="pub-filter" data-filter="conference">Conferences (14)</button>
+      </div>
+
+      <div class="pub-list">
+        <!-- Journals -->
+        <div class="pub-item" data-type="journal">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <span class="pub-type-badge journal">Journal</span>
+            <h4>Efficient Hyperdimensional Computing with Modular Composite Representations</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong>, C. J. Kymn, A. Rosato, A. Loutfi, M. Olivieri, D. Kleyko</p>
+            <p class="pub-venue"><em>IEEE Emerging Topics in Computational Society</em> (submitted)</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="journal">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <span class="pub-type-badge journal">Journal</span>
+            <h4>Efficient Implementation of LinearUCB through Algorithmic Improvements and Vector Computing Acceleration for Embedded Learning Systems</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong>, M. Barbirotta, A. Cheikh, A. Mastrandrea, F. Menichelli, M. Olivieri</p>
+            <p class="pub-venue"><em>ACM Trans. Embedded Comput. Syst.</em>, 2025. DOI: 10.1145/3736226</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="journal">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <span class="pub-type-badge journal">Journal</span>
+            <h4>HD-CB: The First Exploration of Hyperdimensional Computing for Contextual Bandits Problems</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong>, A. Rosato, M. Barbirotta, R. Martino, F. Menichelli, M. Olivieri</p>
+            <p class="pub-venue"><em>IEEE Open J. Comput. Soc.</em> (submitted)</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="journal">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <span class="pub-type-badge journal">Journal</span>
+            <h4>Configurable Hardware Acceleration for Hyperdimensional Computing Extension on RISC-V</h4>
+            <p class="pub-authors">R. Martino, <strong>M. Angioli</strong>, A. Rosato, M. Barbirotta, A. Cheikh, M. Olivieri</p>
+            <p class="pub-venue"><em>IEEE Trans. Comput.</em> (submitted)</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="journal">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <span class="pub-type-badge journal">Journal</span>
+            <h4>Fault Tolerant Voting Circuits: A Dual-Modular-Redundancy Approach for SET Mitigation</h4>
+            <p class="pub-authors">M. Barbirotta, <strong>M. Angioli</strong>, A. Mastrandrea, F. Menichelli, M. Pisani, M. Olivieri</p>
+            <p class="pub-venue"><em>Microproc. Microsyst.</em>, 2025</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="journal">
+          <div class="pub-year">2024</div>
+          <div class="pub-body">
+            <span class="pub-type-badge journal">Journal</span>
+            <h4>Design, Implementation and Evaluation of a New Variable Latency Integer Division Scheme</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong>, M. Barbirotta, A. Cheikh, A. Mastrandrea, F. Menichelli, S. Jamili, M. Olivieri</p>
+            <p class="pub-venue"><em>IEEE Trans. Comput.</em>, vol. 73, no. 7, pp. 1767&ndash;1779, 2024</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="journal">
+          <div class="pub-year">2024</div>
+          <div class="pub-body">
+            <span class="pub-type-badge journal">Journal</span>
+            <h4>Dynamic Triple Modular Redundancy in Interleaved Hardware Threads</h4>
+            <p class="pub-authors">M. Barbirotta, F. Menichelli, A. Cheikh, A. Mastrandrea, <strong>M. Angioli</strong>, M. Olivieri</p>
+            <p class="pub-venue"><em>IEEE Access</em>, vol. 12, pp. 95720&ndash;95735, 2024</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="journal">
+          <div class="pub-year">2023</div>
+          <div class="pub-body">
+            <span class="pub-type-badge journal">Journal</span>
+            <h4>Fault-Tolerant Hardware Acceleration for High-Performance Edge-Computing Nodes</h4>
+            <p class="pub-authors">M. Barbirotta, A. Cheikh, A. Mastrandrea, F. Menichelli, <strong>M. Angioli</strong>, S. Jamili, M. Olivieri</p>
+            <p class="pub-venue"><em>Electronics</em>, vol. 12, no. 17, 2023</p>
+          </div>
+        </div>
+
+        <!-- Conferences -->
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>HD-CB_BIN: A Lightweight Approach for Contextual Bandit Learning in Real-Time Applications</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong> et al.</p>
+            <p class="pub-venue"><em>IEEE IJCNN</em>, Rome, 2025 (Accepted)</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2025</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>A Novel ML Framework for Drowsiness Detection Using an Electrostatic Wearable Sensor and HDC</h4>
+            <p class="pub-authors">L. Ferri, M. Gazzanti P. di Cotrone, <strong>M. Angioli</strong> et al.</p>
+            <p class="pub-venue"><em>IEEE MetroInd4.0&amp;IoT</em>, 2025</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2024</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>AeneasHDC: An Automatic Framework for Deploying HDC Models on FPGAs</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong>, S. Jamili, M. Barbirotta et al.</p>
+            <p class="pub-venue"><em>IEEE IJCNN</em>, Yokohama, 2024</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2024</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>Exploring Variable Latency Dividers in Vector Hardware Accelerators</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong>, M. Barbirotta, A. Cheikh, A. Mastrandrea, M. Olivieri</p>
+            <p class="pub-venue"><em>IEEE PRIME</em>, Larnaca, 2024</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2024</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>SE-UVM: An Integrated Simulation Environment for Single Event Induced Failures Characterization</h4>
+            <p class="pub-authors">M. Barbirotta, <strong>M. Angioli</strong> et al.</p>
+            <p class="pub-venue"><em>IEEE DFT</em>, Oxfordshire, 2024</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2024</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>DMR Voting Circuits for Single-Event-Transient Mitigation</h4>
+            <p class="pub-authors">M. Barbirotta, <strong>M. Angioli</strong> et al.</p>
+            <p class="pub-venue"><em>IEEE DFT</em>, Oxfordshire, 2024</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2024</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>Alternative Implementations of ECC in Register Files of a RISC-V Safety Critical Processor</h4>
+            <p class="pub-authors">M. Barbirotta, <strong>M. Angioli</strong> et al.</p>
+            <p class="pub-venue"><em>ApplePies</em>, 2024</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2023</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>Automatic HW Accelerators Reconfiguration through LinearUCB on a RISC-V Processor</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong>, M. Barbirotta, A. Mastrandrea, S. Jamili, M. Olivieri</p>
+            <p class="pub-venue"><em>IEEE PRIME</em>, Valencia, 2023</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2023</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>Single Event Transient Reliability Analysis on a Fault-Tolerant RISC-V Design</h4>
+            <p class="pub-authors">M. Barbirotta, <strong>M. Angioli</strong> et al.</p>
+            <p class="pub-venue"><em>ApplePies</em>, 2023</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2023</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>Homogeneous Tightly-Coupled Dual Core Lock-Step</h4>
+            <p class="pub-authors">M. Barbirotta et al. (incl. <strong>M. Angioli</strong>)</p>
+            <p class="pub-venue"><em>SIE</em>, 2023</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2023</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>Heterogeneous Tightly-Coupled Dual Core Architecture Against SEEs</h4>
+            <p class="pub-authors">M. Barbirotta et al. (incl. <strong>M. Angioli</strong>)</p>
+            <p class="pub-venue"><em>ApplePies</em>, 2023</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2023</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>A Universal HW Emulator for Verification IPs on FPGA</h4>
+            <p class="pub-authors">S. Jamili et al. (incl. <strong>M. Angioli</strong>)</p>
+            <p class="pub-venue"><em>ApplePies</em>, 2023</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2022</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>Contextual Bandits Algorithms for Reconfigurable Hardware Accelerators</h4>
+            <p class="pub-authors"><strong>M. Angioli</strong>, M. Barbirotta, A. Cheikh et al.</p>
+            <p class="pub-venue"><em>ApplePies</em>, Genova, 2022</p>
+          </div>
+        </div>
+
+        <div class="pub-item" data-type="conference">
+          <div class="pub-year">2022</div>
+          <div class="pub-body">
+            <span class="pub-type-badge conference">Conference</span>
+            <h4>Implementation of Dynamic Acceleration Unit Exchange on a RISC-V Soft-Processor</h4>
+            <p class="pub-authors">S. Jamili et al. (incl. <strong>M. Angioli</strong>)</p>
+            <p class="pub-venue"><em>ApplePies</em>, 2022</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open Source & Projects -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-number">04</span>
+        Open Source &amp; Projects
+      </h2>
+
+      <!-- Featured Project -->
+      <div class="featured-project">
+        <div class="featured-project-content">
+          <div class="featured-badge"><i class="fa-solid fa-star"></i> Featured Open Source</div>
+          <h3>AeneasHDC</h3>
+          <p>
+            The <strong>first open-source automatic framework</strong> for generating flexible HDC hardware accelerators on FPGAs. Supports classification, regression, and clustering with 22 configurable parameters. Automates the full pipeline: model configuration, software instantiation (Python, MATLAB, C++), HLS-based HW generation, Vivado synthesis, and automated characterization reports.
+          </p>
+          <div class="featured-tech">
+            <span>Python</span><span>MATLAB</span><span>C++</span><span>HLS</span><span>Vivado</span><span>FPGA</span>
+          </div>
+          <a href="https://github.com/EEESlab/AeneasHDC" target="_blank" class="btn btn-primary">
+            <i class="fa-brands fa-github"></i> View on GitHub
+          </a>
+        </div>
+        <div class="featured-project-visual">
+          <div class="pipeline-diagram">
+            <div class="pipeline-step"><i class="fa-solid fa-sliders"></i><span>Configure</span></div>
+            <div class="pipeline-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="pipeline-step"><i class="fa-solid fa-code"></i><span>Generate</span></div>
+            <div class="pipeline-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="pipeline-step"><i class="fa-solid fa-microchip"></i><span>Synthesize</span></div>
+            <div class="pipeline-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="pipeline-step"><i class="fa-solid fa-chart-bar"></i><span>Report</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <h3 class="subsection-title">Technical Expertise</h3>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-microchip"></i> Hardware Design</h4>
+          <div class="skill-tags">
+            <span>VHDL</span><span>SystemVerilog</span><span>Vivado</span><span>Vivado HLS</span><span>Synopsys Fusion Compiler</span><span>ModelSim</span><span>UVM</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-code"></i> Programming</h4>
+          <div class="skill-tags">
+            <span>C</span><span>C++</span><span>Python</span><span>Bash</span><span>MATLAB</span><span>Tcl</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-brain"></i> AI / ML</h4>
+          <div class="skill-tags">
+            <span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span><span>NumPy</span><span>Pandas</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4><i class="fa-solid fa-server"></i> Embedded Systems</h4>
+          <div class="skill-tags">
+            <span>RISC-V</span><span>ARM Cortex-M</span><span>STM32</span><span>Petalinux</span><span>Yocto</span><span>AXI</span><span>SPI/I2C</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-number">05</span>
+        Experience &amp; Education
+      </h2>
+
+      <div class="exp-edu-grid">
+        <!-- Experience -->
+        <div>
+          <h3 class="subsection-title">Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Jan 2026 &ndash; Jun 2026</span>
+                <h4>Research Collaborator</h4>
+                <p class="timeline-place">Sapienza University of Rome</p>
+                <p>Post-doctoral collaboration on HDC algorithm analysis and dedicated hardware solutions for FPGA and ASIC implementation.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Mar 2025 &ndash; Jul 2025</span>
+                <h4>Visiting Researcher</h4>
+                <p class="timeline-place">AASS Research Centre, &Ouml;rebro University, Sweden</p>
+                <p>Designed the first MCR hardware accelerator. Joint manuscript with Dr. Denis Kleyko. Evaluated across 123 classification datasets.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Nov 2022 &ndash; Dec 2025</span>
+                <h4>Doctoral Researcher</h4>
+                <p class="timeline-place">Digital Systems Lab, DIET Dept., Sapienza</p>
+                <p>Three-year program on algorithmic-hardware co-design: HDC accelerators, RISC-V extensions, variable-latency arithmetic, contextual bandits.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Jan 2022 &ndash; Dec 2024</span>
+                <h4>University Tutor &mdash; 160 hours</h4>
+                <p class="timeline-place">Sapienza University of Rome</p>
+                <p>Digital System Programming (140h) and Digital System Architectures (20h). Tutored 20+ Master's students on FPGA design and HW acceleration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div>
+          <h3 class="subsection-title">Education</h3>
+          <div class="timeline">
+            <div class="timeline-item timeline-highlight">
+              <div class="timeline-dot dot-accent"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Nov 2022 &ndash; May 2026</span>
+                <h4>Ph.D. in ICT &mdash; Electronic Engineering</h4>
+                <p class="timeline-place">Sapienza University of Rome</p>
+                <p>Thesis: &ldquo;Algorithmic Hardware Co-Design for Efficient Embedded Intelligence.&rdquo; Evaluated on FPGA (Xilinx) and ASIC (GF22FDX) with RISC-V Klessydra cores.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Sep 2019 &ndash; Jul 2022</span>
+                <h4>M.Sc. in Electronic Engineering</h4>
+                <p class="timeline-place">Sapienza University of Rome &mdash; <strong>110/110 cum laude</strong></p>
+                <p>Thesis on contextual bandit algorithms on RISC-V with reconfigurable vector acceleration. Up to 45x speedup on matrix operations.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Sep 2016 &ndash; Dec 2019</span>
+                <h4>B.Sc. in Electronic Engineering</h4>
+                <p class="timeline-place">Sapienza University of Rome</p>
+                <p>Thesis: &ldquo;State of the Art in Neuromorphic Computing.&rdquo; Survey of spiking neural networks and brain-inspired architectures.</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="subsection-title" style="margin-top: 2rem;">Selected Training</h3>
+          <div class="training-list">
+            <div class="training-item">
+              <i class="fa-solid fa-certificate"></i>
+              <span>EFCL Winter School on Open Source IC Design &mdash; ETH Zurich, 2026</span>
+            </div>
+            <div class="training-item">
+              <i class="fa-solid fa-certificate"></i>
+              <span>Synopsys Fusion Compiler (ASIC Flow) &mdash; Europractice, 2024</span>
+            </div>
+            <div class="training-item">
+              <i class="fa-solid fa-certificate"></i>
+              <span>ACM/HiPEAC Summer School on HPC for AI &mdash; Barcelona, 2023</span>
+            </div>
+            <div class="training-item">
+              <i class="fa-solid fa-certificate"></i>
+              <span>SystemVerilog &amp; UVM &mdash; Europractice, 2023</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-number">06</span>
+        Get in Touch
+      </h2>
+      <div class="contact-grid">
+        <div class="contact-text">
+          <p class="lead">
+            I am open to collaborations, visiting positions, and discussions about hardware-accelerated AI, HDC/VSA, or embedded intelligence. Feel free to reach out.
+          </p>
+          <div class="contact-cards">
+            <a href="mailto:angioli.marco@gmail.com" class="contact-card">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>angioli.marco@gmail.com</p>
+              </div>
+            </a>
+            <a href="https://phd.uniroma1.it/web/MARCO-ANGIOLI_nP1773057_IT.aspx" target="_blank" class="contact-card">
+              <i class="fa-solid fa-university"></i>
+              <div>
+                <h4>Academic Profile</h4>
+                <p>Sapienza University of Rome</p>
+              </div>
+            </a>
+            <div class="contact-card">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Rome, Italy</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://github.com/marcoangioli" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://scholar.google.com/" target="_blank"><i class="fa-brands fa-google-scholar"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p>&copy; 2026 Marco Angioli. Built with passion for efficient hardware.</p>
+        <div class="footer-links">
+          <a href="#hero">Back to top</a>
+          <a href="CV.pdf" target="_blank">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
